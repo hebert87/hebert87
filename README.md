@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="Jessica Hebert’s Cozy Coding Desk.png" width="100%" />
+</div>
 <div align="center">
 
 # 👋🏽 Hey, I'm Jessica!

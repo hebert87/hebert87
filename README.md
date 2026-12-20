@@ -61,3 +61,24 @@ Contributing to an open-source platform for energy monitoring and visualization.
 ### 💼 Job Application Tracker
 A full-stack application focused on organizing and tracking job applications.
 
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=hebert87&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hebert87&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks for stopping by!
+
+*Still learning. Still building. Always growing.*
+
+</div>

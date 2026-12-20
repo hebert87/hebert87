@@ -43,3 +43,21 @@ I'm a software developer who enjoys solving problems, exploring new technologies
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🏋🏽 MOVA
+An AI-powered mobile fitness coach exploring personalized fitness experiences and movement tracking.
+
+[View Repository](https://github.com/hebert87/mova)
+
+### ⚡ OpenEnergyDashboard
+Contributing to an open-source platform for energy monitoring and visualization.
+
+[View Repository](https://github.com/OpenEnergyDashboard/OED)
+
+### 💼 Job Application Tracker
+A full-stack application focused on organizing and tracking job applications.
+
